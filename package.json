@@ -1,0 +1,32 @@
+{
+  "name": "phone-drop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Move files between your phone and your computer over Wi-Fi: scan a QR code, no app on the phone.",
+  "license": "MIT",
+  "author": "Alan Reis (https://hoyasumii.dev)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hoyasumii/phone-drop.git"
+  },
+  "keywords": ["file-transfer", "wifi", "qr-code", "android", "macos", "lan", "local-first"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "tsx src/server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "busboy": "^1.6.0",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "devDependencies": {
+    "@types/busboy": "^1.5.4",
+    "@types/node": "^22.0.0",
+    "@types/qrcode-terminal": "^0.12.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
